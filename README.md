@@ -169,7 +169,7 @@ The current prototype runs entirely **locally**, with demo data and simulated pa
 ## Tools & learning
 
 <p align="center">
-  <img src="./assets/animated-toolkit.svg?v=2" width="100%" alt="Animated icons: Python, FastAPI, Go, Java, JavaScript, React, HTML, CSS, AWS, Docker, Linux, Git, GitHub, Kali Linux, SQLite, PostgreSQL, Vite, GitHub Actions, VS Code, AlmaLinux, Debian, Ubuntu, Wireshark, Linux Servers and Backups" />
+  <img src="https://raw.githubusercontent.com/JosueRBorja/JosueRBorja/a606dfb59dcc5d0382a3a0d443a36ead49c5fc4d/assets/animated-toolkit.svg" width="100%" alt="Animated icons: Python, FastAPI, Go, Java, JavaScript, React, HTML, CSS, AWS, Docker, Linux, Git, GitHub, Kali Linux, SQLite, PostgreSQL, Vite, GitHub Actions, VS Code, AlmaLinux, Debian, Ubuntu, Wireshark, Linux Servers and Backups" />
 </p>
 
 <p align="center">
