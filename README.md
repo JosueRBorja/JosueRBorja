@@ -5,6 +5,7 @@
 <p align="center">
   <a href="#about-me">About</a> &nbsp;·&nbsp;
   <a href="#selected-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#cybersecurity--linux">Cybersecurity</a> &nbsp;·&nbsp;
   <a href="#tools--learning">Toolkit</a> &nbsp;·&nbsp;
   <a href="#github-stats">Stats</a> &nbsp;·&nbsp;
   <a href="#community">Community</a> &nbsp;·&nbsp;
@@ -12,7 +13,7 @@
 </p>
 
 <p align="center">
-  <b>Full Stack Developer · Backend & Cloud · Python, FastAPI, React & AWS.</b><br/>
+  <b>Full Stack Developer · Backend & Cloud · Linux & Cybersecurity.</b><br/>
   Aprendo construyendo: una idea, una API y un proyecto a la vez.
 </p>
 
@@ -27,7 +28,7 @@
 
 I'm **Josue Ramírez Borja**, a **full stack developer with a focus on backend development and cloud**, based in **Quito, Ecuador**. I build applications with **Python, FastAPI and React**, and work on cloud projects with **AWS**.
 
-My projects connect interfaces, REST APIs and databases, with attention to code organization, validation and testing. I also explore **Linux, system administration and application security**.
+My projects connect interfaces, REST APIs and databases, with attention to code organization, validation and testing. I also work with **Linux server administration, backups, Docker and cybersecurity**, using **AlmaLinux, Debian, Ubuntu and Wireshark**.
 
 Alongside my projects, I'm studying **Information Systems Engineering at Universidad Internacional del Ecuador (UIDE)**.
 
@@ -38,6 +39,19 @@ Outside the terminal, you'll find me with a camera, exploring nature or spending
 </p>
 
 <img src="./assets/circuit-divider.svg" width="100%" alt="Animated circuit divider" />
+
+## Cybersecurity & Linux
+
+<img src="./assets/studio-cybersecurity.svg" width="100%" alt="Linux server administration with AlmaLinux, Debian and Ubuntu; backups; Docker containers; network traffic analysis with Wireshark" />
+
+I combine application development with hands-on **Linux administration and cybersecurity**. My toolkit includes **AlmaLinux, Debian and Ubuntu** for servers, **Docker** for containers, and **Wireshark** for network traffic analysis.
+
+| Area | What I work with |
+| :--- | :--- |
+| Linux & servers | Administration of AlmaLinux, Debian and Ubuntu server environments. |
+| Backups | Creating and managing backup copies for systems and data. |
+| Containers | Working with Docker to run and manage application environments. |
+| Network analysis & cybersecurity | Capturing and inspecting network traffic with Wireshark in my own environments and labs. |
 
 ## Selected projects
 
@@ -266,7 +280,7 @@ I enjoy spaces where people share what they're building, solve problems together
 
 Soy **Josue Ramírez Borja**, **desarrollador full stack con enfoque en backend y cloud**, en Quito, Ecuador. Desarrollo aplicaciones con **Python, FastAPI y React**, y trabajo en proyectos con **AWS**. Me interesa crear APIs, conectar interfaces con bases de datos y mantener el código organizado, con validaciones y pruebas.
 
-Complemento mis proyectos con mis estudios de **Ingeniería en Sistemas de la Información en la UIDE**, y sigo profundizando en Linux, administración de sistemas y seguridad.
+Complemento mis proyectos con mis estudios de **Ingeniería en Sistemas de la Información en la UIDE**, y trabajo con **servidores AlmaLinux, Debian y Ubuntu**, **copias de seguridad**, **Docker** y **análisis de tráfico de red con Wireshark**, junto con mi práctica en ciberseguridad.
 
 EcoRAEE Cloud es uno de mis proyectos personales: reúne una tienda, ventas, taller, inventario, finanzas y trazabilidad de equipos electrónicos. Su versión actual funciona de manera local.
 
@@ -278,6 +292,6 @@ Fuera del código disfruto la fotografía, la naturaleza y los caballos. Este es
 
 <p align="center">
   <b>Build something useful. Stay curious.</b><br/>
-  <sub>Backend · Cloud · Photography &nbsp; / &nbsp; Quito, Ecuador</sub>
+  <sub>Backend · Cloud · Linux · Cybersecurity · Photography &nbsp; / &nbsp; Quito, Ecuador</sub>
 </p>
 
