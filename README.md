@@ -1,11 +1,12 @@
 <p align="center">
-  <img src="./assets/studio-header.svg" width="100%" alt="Josue Ramírez Borja — Backend, cloud and curiosity. Quito, Ecuador." />
+  <img src="./assets/profile-header.svg" width="100%" alt="Josue Ramírez Borja — Backend, cloud and curiosity. Quito, Ecuador." />
 </p>
 
 <p align="center">
   <a href="#about-me">About</a> &nbsp;·&nbsp;
   <a href="#selected-projects">Projects</a> &nbsp;·&nbsp;
   <a href="#tools--learning">Toolkit</a> &nbsp;·&nbsp;
+  <a href="#github-stats">Stats</a> &nbsp;·&nbsp;
   <a href="#community">Community</a> &nbsp;·&nbsp;
   <a href="#beyond-the-terminal">Photography</a>
 </p>
@@ -16,9 +17,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/josue-ramirez-18388019a/"><img src="https://img.shields.io/badge/LinkedIn-Let%27s_connect-1967D2?style=flat-square" alt="Connect on LinkedIn" /></a>
-  <a href="https://www.instagram.com/sir_josu.rb19/"><img src="https://img.shields.io/badge/Instagram-Photography-EA4335?style=flat-square" alt="Photography on Instagram" /></a>
-  <a href="https://github.com/JosueRBorja?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_my_code-232F3E?style=flat-square" alt="Explore my repositories" /></a>
+  <a href="https://www.linkedin.com/in/josue-ramirez-18388019a/"><img src="https://img.shields.io/badge/LinkedIn-Let%27s_connect-1967D2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+  <a href="https://www.instagram.com/sir_josu.rb19/"><img src="https://img.shields.io/badge/Instagram-Photography-EA4335?style=for-the-badge" alt="Photography on Instagram" /></a>
+  <a href="mailto:josueramirezborja1@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-228C80?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Josue" /></a>
+  <a href="https://github.com/JosueRBorja?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore_my_code-232F3E?style=for-the-badge" alt="Explore my repositories" /></a>
 </p>
 
 ## About me
@@ -41,6 +43,28 @@ Outside the terminal, you'll find me with a camera, exploring nature or spending
 
 Start with my full-stack applications and backend/cloud projects. Each repository documents its scope, setup and current limitations.
 
+<a href="https://github.com/JosueRBorja/Manipulaci-n-3D"><img src="./assets/studio-neuro.svg" width="100%" alt="Neuro — manipulate 3D objects with hand gestures, explore neural networks and a connected world" /></a>
+
+**[Explore Neuro →](https://github.com/JosueRBorja/Manipulaci-n-3D)** · Hand tracking, editable holographic scenes and connected worlds.
+
+A camera-based **Three.js + MediaPipe** experiment: move, rotate and scale objects with your hands; select controls with gestures; explore neurons and a globe. Includes undo/redo, scene import/export and local dependencies.
+
+<details>
+<summary><b>See Neuro in action · project screenshot</b></summary>
+
+<img src="https://raw.githubusercontent.com/JosueRBorja/Manipulaci-n-3D/master/neuro-vista.png" width="100%" alt="Real screenshot of the Neuro 3D hand-gesture interface" />
+
+</details>
+
+<a href="https://github.com/JosueRBorja/EcoRAEE-Cloud"><img src="./assets/studio-awstore.svg" width="100%" alt="AWStore — React, FastAPI and SQLite circular-commerce academic application" /></a>
+
+**[Explore AWStore →](https://github.com/JosueRBorja/EcoRAEE-Cloud)** · The current academic EcoRAEE application.
+
+A technology storefront with inventory, demo financing, electronic-waste evidence and a circular-network simulation. Built with **React, FastAPI and SQLite**; runs **locally with fictitious data and simulated payments**.
+
+<details>
+<summary><b>Earlier personal version · EcoRAEE Cloud</b></summary>
+
 <a href="https://github.com/JosueRBorja/Sistema-Empresarial"><img src="./assets/studio-ecoraee.svg" width="100%" alt="Featured personal project: EcoRAEE Cloud. React, FastAPI and SQLite. Storefront, trade-ins, inventory, finance and RAEE traceability. Runs locally with simulated payments." /></a>
 
 **[Explore EcoRAEE Cloud →](https://github.com/JosueRBorja/Sistema-Empresarial)** &nbsp;·&nbsp; [Preserved version: v0.1.0-personal](https://github.com/JosueRBorja/Sistema-Empresarial/tree/v0.1.0-personal)
@@ -51,6 +75,8 @@ The current prototype runs entirely **locally**, with demo data and simulated pa
 
 [View the storefront screenshot and setup guide →](https://github.com/JosueRBorja/Sistema-Empresarial#vista-de-la-aplicación)
 
+</details>
+
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/JosueRBorja/acortador-enlaces-aws"><img src="./assets/studio-nexo.svg" width="100%" alt="Nexo — URL shortener with FastAPI, DynamoDB, EC2 and S3" /></a><br/><a href="https://github.com/JosueRBorja/acortador-enlaces-aws"><b>Explore Nexo →</b></a></td>
@@ -58,7 +84,7 @@ The current prototype runs entirely **locally**, with demo data and simulated pa
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/JosueRBorja/EXAMEN1"><img src="./assets/studio-frame.svg" width="100%" alt="FRAME — video platform with React, Vite, FastAPI, SQLite and local media storage" /></a><br/><a href="https://github.com/JosueRBorja/EXAMEN1"><b>Explore FRAME →</b></a></td>
-<td width="50%" valign="top"><a href="https://github.com/JosueRBorja/API-FastAPI-con-Amazon-RDS"><img src="./assets/studio-rds.svg" width="100%" alt="FastAPI + Amazon RDS — An API project exploring cloud databases. Python · FastAPI · Amazon RDS" /></a><br/><a href="https://github.com/JosueRBorja/API-FastAPI-con-Amazon-RDS"><b>Explore FastAPI + Amazon RDS →</b></a></td>
+<td width="50%" valign="top"><a href="https://github.com/JosueRBorja/Programacion-gestor-de-e-commerce"><img src="./assets/studio-commerce-go.svg" width="100%" alt="Go e-commerce management project" /></a><br/><a href="https://github.com/JosueRBorja/Programacion-gestor-de-e-commerce"><b>Explore E-commerce Manager →</b></a></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/JosueRBorja/api-biblioteca"><img src="./assets/studio-library.svg" width="100%" alt="Library API — book and user CRUD with FastAPI, SQLModel and SQLite" /></a><br/><a href="https://github.com/JosueRBorja/api-biblioteca"><b>Explore Library API →</b></a></td>
@@ -67,12 +93,12 @@ The current prototype runs entirely **locally**, with demo data and simulated pa
 </table>
 
 <details>
-<summary><b>Explore 4 more projects: deployment practice, Go, store & video interface</b></summary>
+<summary><b>Explore 3 more projects: deployment practice, store & video interface</b></summary>
 
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/JosueRBorja/videotube-lite-"><img src="./assets/studio-videotube.svg" width="100%" alt="VideoTube Lite — learning fork of LeirBaGMC's S3 deployment project" /></a><br/><a href="https://github.com/JosueRBorja/videotube-lite-"><b>Explore the learning fork →</b></a></td>
-<td width="50%" valign="top"><a href="https://github.com/JosueRBorja/Programacion-gestor-de-e-commerce"><img src="./assets/studio-commerce-go.svg" width="100%" alt="E-commerce Manager — E-commerce management programming project. Go" /></a><br/><a href="https://github.com/JosueRBorja/Programacion-gestor-de-e-commerce"><b>Explore E-commerce Manager →</b></a></td>
+<td width="50%" valign="top">S3 delivery practice using GitHub Actions and OIDC.<br/><sub>Learning fork; original project by LeirBaGMC.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/JosueRBorja/Examen_Web_JRB"><img src="./assets/studio-store.svg" width="100%" alt="Online Store — A store project with frontend and Python backend. Python · HTML · CSS" /></a><br/><a href="https://github.com/JosueRBorja/Examen_Web_JRB"><b>Explore Online Store →</b></a></td>
@@ -84,43 +110,45 @@ The current prototype runs entirely **locally**, with demo data and simulated pa
 
 ### Complete project directory
 
-All **33 public project repositories** remain accessible here. Applications are featured above; earlier versions, programming exercises and GitHub Skills labs are grouped below.
-
 <details>
-<summary><b>Open programming, web & security projects (15)</b></summary>
+<summary><b>Browse all public repositories · applications, experiments and learning labs</b></summary>
+
+<!-- PROJECTS:START -->
+
+**28 public project repositories**, including learning labs and forks.
 
 | Repository | Focus |
 | :--- | :--- |
-| [Password exercise · empty archive](https://github.com/JosueRBorja/Decifrado_de_contrase-as) | Reserved archive; no source files currently published. |
-| [Password search · local lab](https://github.com/JosueRBorja/Decifrado_de_contrase-as.) | Local combinatorial-search exercise. |
-| [Login · initial exercise](https://github.com/JosueRBorja/clave) | FastAPI login example preserved as text files. |
-| [Keyboard events · lab](https://github.com/JosueRBorja/teclado) | Local input-event observation exercise. |
-| [XOR cipher · practice](https://github.com/JosueRBorja/Cifrado) | Reversible text transformation exercise. |
-| [AddRoundKey](https://github.com/JosueRBorja/Add-round-key) | XOR operation on state and round-key matrices. |
-| [AES transformations](https://github.com/JosueRBorja/AES) | Learning implementation; original team credits retained. |
-| [FastAPI experiments](https://github.com/JosueRBorja/Pruebas_FastApi) | Initial user routes and data validation. |
-| [Login API](https://github.com/JosueRBorja/Login_fastapi) | Registration and credential-validation practice. |
-| [Sequential search · lab](https://github.com/JosueRBorja/Bruteforce_SIR_Josue) | Local enumeration and complexity exercise. |
-| [Vulnerable authentication · lab](https://github.com/JosueRBorja/api-y-ataque-de-seguridad-) | Deliberately vulnerable local teaching API. |
-| [Keyboard logging · experiment](https://github.com/JosueRBorja/simple-virus) | Historical repository name; local keyboard-event study. |
-| [XOR encoder / decoder](https://github.com/JosueRBorja/Encriptador-Desencriptado-xor) | Python encryption and decryption exercise. |
-| [First HTML page](https://github.com/JosueRBorja/html) | Initial frontend practice. |
-| [Inspira · earlier mockup](https://github.com/JosueRBorja/proyecto-inspira) | Static predecessor of the integrated application. |
+| <a href="https://github.com/JosueRBorja/acortador-enlaces-aws">acortador-enlaces-aws</a> | Nexo: URL shortener built with Python, FastAPI, DynamoDB, EC2 and S3. Includes local development, automated tests and CloudFormation deployment. |
+| <a href="https://github.com/JosueRBorja/Add-round-key">Add-round-key</a> | XOR operation on state and round-key matrices. |
+| <a href="https://github.com/JosueRBorja/AES">AES</a> | Code created by UIDE students JR, ZR, MV, WJ |
+| <a href="https://github.com/JosueRBorja/api-biblioteca">api-biblioteca</a> | REST API for managing books and users, built with Python, FastAPI, SQLModel and SQLite. Includes CRUD endpoints and HTTP error handling. |
+| <a href="https://github.com/JosueRBorja/Bruteforce_SIR_Josue">Bruteforce_SIR_Josue</a> | Local enumeration and algorithm-complexity exercise. |
+| <a href="https://github.com/JosueRBorja/Cifrado">Cifrado</a> | XOR text-transformation exercise. |
+| <a href="https://github.com/JosueRBorja/Decifrado_de_contrase-as">Decifrado_de_contrase-as</a> | Reserved repository; no source files currently published. |
+| <a href="https://github.com/JosueRBorja/Decifrado_de_contrase-as.">Decifrado_de_contrase-as.</a> | Local combinatorial-search exercise. |
+| <a href="https://github.com/JosueRBorja/EcoRAEE-Cloud">EcoRAEE-Cloud</a> | AWStore: React / FastAPI / SQLite circular commerce; local academic demo. |
+| <a href="https://github.com/JosueRBorja/Encriptador-Desencriptado-xor">Encriptador-Desencriptado-xor</a> | Python XOR encoding and decoding exercise. |
+| <a href="https://github.com/JosueRBorja/Examen_Web_JRB">Examen_Web_JRB</a> | Tienda en linea |
+| <a href="https://github.com/JosueRBorja/EXAMEN1">EXAMEN1</a> | FRAME: React / FastAPI video platform and local media storage. |
+| <a href="https://github.com/JosueRBorja/html">html</a> | First HTML exercises. |
+| <a href="https://github.com/JosueRBorja/inspira-proyect">inspira-proyect</a> | Inspira: visual discovery interface, FastAPI and image storage. |
+| <a href="https://github.com/JosueRBorja/Manipulaci-n-3D">Manipulaci-n-3D</a> | Neuro: hand-controlled 3D scenes, neural networks and holographic objects. |
+| <a href="https://github.com/JosueRBorja/Portafolio-HTML-JRB">Portafolio-HTML-JRB</a> | Personal web portfolio built with HTML and CSS as part of my Information Systems Engineering studies at UIDE. |
+| <a href="https://github.com/JosueRBorja/Programacion-gestor-de-e-commerce">Programacion-gestor-de-e-commerce</a> | Go e-commerce management project. |
+| <a href="https://github.com/JosueRBorja/Prototipo-de-youtube">Prototipo-de-youtube</a> | Este es un prototipo de youtube con varios html y css |
+| <a href="https://github.com/JosueRBorja/proyecto-inspira">proyecto-inspira</a> | Proyecto-Integrador |
+| <a href="https://github.com/JosueRBorja/Sistema-Empresarial">Sistema-Empresarial</a> | Preserved EcoRAEE personal version; local storefront and business workflows. |
+| <a href="https://github.com/JosueRBorja/videotube-lite-">videotube-lite- · learning fork</a> | Learning fork: static HTML/CSS site with GitHub Actions deployment to AWS S3 using OIDC. Original project by LeirBaGMC. |
+| <a href="https://github.com/JosueRBorja/skills-communicate-using-markdown">skills-communicate-using-markdown</a> | Exercise: Communicate using Markdown |
+| <a href="https://github.com/JosueRBorja/skills-connect-the-dots">skills-connect-the-dots</a> | My clone repository |
+| <a href="https://github.com/JosueRBorja/skills-getting-started-with-github-copilot">skills-getting-started-with-github-copilot</a> | Exercise: Get started using GitHub Copilot |
+| <a href="https://github.com/JosueRBorja/skills-introduction-to-codeql">skills-introduction-to-codeql</a> | Exercise: Introduction to CodeQL |
+| <a href="https://github.com/JosueRBorja/skills-introduction-to-git">skills-introduction-to-git</a> | Exercise: Introduction to Git |
+| <a href="https://github.com/JosueRBorja/skills-review-pull-requests">skills-review-pull-requests</a> | Exercise: Review pull requests |
+| <a href="https://github.com/JosueRBorja/skills-secure-repository-supply-chain">skills-secure-repository-supply-chain</a> | Exercise: Secure your Repository Supply Chain |
 
-</details>
-
-<details>
-<summary><b>Open GitHub Skills learning labs (7)</b></summary>
-
-| Repository | Focus |
-| :--- | :--- |
-| [skills-introduction-to-git](https://github.com/JosueRBorja/skills-introduction-to-git) | GitHub Skills: introduction to git. |
-| [skills-introduction-to-codeql](https://github.com/JosueRBorja/skills-introduction-to-codeql) | GitHub Skills: introduction to codeql. |
-| [skills-getting-started-with-github-copilot](https://github.com/JosueRBorja/skills-getting-started-with-github-copilot) | GitHub Skills: getting started with github copilot. |
-| [skills-communicate-using-markdown](https://github.com/JosueRBorja/skills-communicate-using-markdown) | GitHub Skills: communicate using markdown. |
-| [skills-secure-repository-supply-chain](https://github.com/JosueRBorja/skills-secure-repository-supply-chain) | GitHub Skills: secure repository supply chain. |
-| [skills-review-pull-requests](https://github.com/JosueRBorja/skills-review-pull-requests) | GitHub Skills: review pull requests. |
-| [skills-connect-the-dots](https://github.com/JosueRBorja/skills-connect-the-dots) | GitHub Skills: connect the dots. |
+<!-- PROJECTS:END -->
 
 </details>
 
@@ -130,14 +158,22 @@ All **33 public project repositories** remain accessible here. Applications are 
   <img src="./assets/animated-toolkit.svg" width="100%" alt="Animated icons: Python, FastAPI, Go, Java, JavaScript, React, HTML, CSS, AWS, Docker, Linux, Git, GitHub, Kali Linux, SQLite, PostgreSQL, Vite, GitHub Actions and VS Code" />
 </p>
 
+<p align="center">
+  <img src="./assets/toolkit-extra-icons.svg" width="70%" alt="Additional tools: C#, C++, PowerShell, Node.js, DynamoDB, MySQL and Vercel" /><br/>
+  <sub>C# · C++ · PowerShell · Node.js · DynamoDB · MySQL · Vercel</sub>
+</p>
+
 <img src="./assets/studio-toolkit.svg" width="100%" alt="Backend: Python, FastAPI, SQL, SQLModel, SQLite, DynamoDB. Frontend: JavaScript, React, HTML, CSS, Vite. Cloud: AWS, Docker, Git, EC2, S3, GitHub Actions." />
+
+<p align="center"><img src="https://img.shields.io/badge/Three.js-3D_graphics-171D2B?style=flat-square&amp;logo=threedotjs" alt="Three.js" /> <img src="https://img.shields.io/badge/MediaPipe-Hand_tracking-157E83?style=flat-square" alt="MediaPipe" /> <img src="https://img.shields.io/badge/SQLModel-Data_models-246B78?style=flat-square" alt="SQLModel" /> <img src="https://img.shields.io/badge/pytest-Testing-315E88?style=flat-square&amp;logo=pytest" alt="pytest" /> <img src="https://img.shields.io/badge/AWS-EC2_·_S3_·_IAM_·_CloudFormation-9C641A?style=flat-square" alt="AWS services: EC2, S3, IAM and CloudFormation" /></p>
 
 The icons show tools I've used or explored; they are not proficiency ratings.
 
 | Focus | Evidence in my repositories |
 | :--- | :--- |
 | Full-stack applications | [FRAME](https://github.com/JosueRBorja/EXAMEN1): video publishing, playback and comments. [EcoRAEE](https://github.com/JosueRBorja/Sistema-Empresarial): React, FastAPI, SQLite, roles and business workflows. [Inspira](https://github.com/JosueRBorja/inspira-proyect): web interface, API and image storage. |
-| Backend & data | [Library API](https://github.com/JosueRBorja/api-biblioteca): CRUD with SQLModel. [RDS API](https://github.com/JosueRBorja/API-FastAPI-con-Amazon-RDS): PostgreSQL configuration and modular routes. |
+| Backend & data | [Library API](https://github.com/JosueRBorja/api-biblioteca): CRUD with SQLModel. [AWStore](https://github.com/JosueRBorja/EcoRAEE-Cloud): FastAPI, SQLite and circular-commerce workflows. |
+| Interactive 3D | [Neuro](https://github.com/JosueRBorja/Manipulaci-n-3D): Three.js, MediaPipe, hand gestures and scene persistence. |
 | Cloud & delivery | [Nexo](https://github.com/JosueRBorja/acortador-enlaces-aws): EC2, S3, DynamoDB and tests. [VideoTube Lite](https://github.com/JosueRBorja/videotube-lite-): learning fork with an S3/GitHub Actions workflow. |
 | Continuing practice | Go, Java, Linux, system administration and security through coursework and labs. |
 
@@ -187,6 +223,36 @@ I enjoy spaces where people share what they're building, solve problems together
 
 <p align="center"><a href="https://www.instagram.com/sir_josu.rb19/"><b>Explore my photography on Instagram → @sir_josu.rb19</b></a></p>
 
+## GitHub stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/overview.dark.svg" />
+  <img src="./assets/profile-cards/overview.light.svg" width="100%" alt="GitHub overview: repositories, contributions, stars and activity" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/contributions.dark.svg" />
+  <img src="./assets/profile-cards/contributions.light.svg" width="100%" alt="3D contribution calendar with current and longest streaks" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/languages.dark.svg" />
+  <img src="./assets/profile-cards/languages.light.svg" width="100%" alt="Most-used languages across my repositories" />
+</picture>
+
+<details>
+<summary><b>Activity momentum · contributions over time</b></summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/momentum.dark.svg" />
+  <img src="./assets/profile-cards/momentum.light.svg" width="100%" alt="GitHub activity momentum chart" />
+</picture>
+
+</details>
+
+<sub>Automatically refreshed daily from GitHub data. Language sizes describe repository code, not proficiency.</sub>
+
+
 ## Activity
 
 <picture>
@@ -214,3 +280,4 @@ Fuera del código disfruto la fotografía, la naturaleza y los caballos. Este es
   <b>Build something useful. Stay curious.</b><br/>
   <sub>Backend · Cloud · Photography &nbsp; / &nbsp; Quito, Ecuador</sub>
 </p>
+
