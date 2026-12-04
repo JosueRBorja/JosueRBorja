@@ -1,3 +1,4 @@
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=JosueRBorja&theme=0)](https://git-wrapped.com/profiles/JosueRBorja)
 <p align="center">
   <img src="./assets/profile-header.svg" width="100%" alt="Josue Ramírez Borja — Backend, cloud and curiosity. Quito, Ecuador." />
 </p>
