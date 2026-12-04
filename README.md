@@ -129,31 +129,32 @@ The current prototype runs entirely **locally**, with demo data and simulated pa
 
 <!-- PROJECTS:START -->
 
-**28 public project repositories**, including learning labs and forks.
+**29 public project repositories**, including learning labs and forks.
 
 | Repository | Focus |
 | :--- | :--- |
-| <a href="https://github.com/JosueRBorja/acortador-enlaces-aws">acortador-enlaces-aws</a> | Nexo: URL shortener built with Python, FastAPI, DynamoDB, EC2 and S3. Includes local development, automated tests and CloudFormation deployment. |
+| <a href="https://github.com/JosueRBorja/acortador-enlaces-aws">acortador-enlaces-aws</a> | Nexo: FastAPI URL shortener with DynamoDB, EC2, S3, CloudFormation and tests. |
 | <a href="https://github.com/JosueRBorja/Add-round-key">Add-round-key</a> | XOR operation on state and round-key matrices. |
-| <a href="https://github.com/JosueRBorja/AES">AES</a> | Code created by UIDE students JR, ZR, MV, WJ |
+| <a href="https://github.com/JosueRBorja/AES">AES</a> | Academic AES transformations; original team credits: JR, ZR, MV and WJ. |
 | <a href="https://github.com/JosueRBorja/api-biblioteca">api-biblioteca</a> | REST API for managing books and users, built with Python, FastAPI, SQLModel and SQLite. Includes CRUD endpoints and HTTP error handling. |
 | <a href="https://github.com/JosueRBorja/Bruteforce_SIR_Josue">Bruteforce_SIR_Josue</a> | Local enumeration and algorithm-complexity exercise. |
 | <a href="https://github.com/JosueRBorja/Cifrado">Cifrado</a> | XOR text-transformation exercise. |
 | <a href="https://github.com/JosueRBorja/Decifrado_de_contrase-as">Decifrado_de_contrase-as</a> | Reserved repository; no source files currently published. |
 | <a href="https://github.com/JosueRBorja/Decifrado_de_contrase-as.">Decifrado_de_contrase-as.</a> | Local combinatorial-search exercise. |
-| <a href="https://github.com/JosueRBorja/EcoRAEE-Cloud">EcoRAEE-Cloud</a> | AWStore: React / FastAPI / SQLite circular commerce; local academic demo. |
+| <a href="https://github.com/JosueRBorja/EcoRAEE-Cloud">EcoRAEE-Cloud</a> | AWStore: academic circular-commerce application; React, FastAPI and SQLite; local demo. |
 | <a href="https://github.com/JosueRBorja/Encriptador-Desencriptado-xor">Encriptador-Desencriptado-xor</a> | Python XOR encoding and decoding exercise. |
+| <a href="https://github.com/JosueRBorja/EXAMEN1">EXAMEN1</a> | FRAME: React / FastAPI video platform with SQLite and local media. |
 | <a href="https://github.com/JosueRBorja/Examen_Web_JRB">Examen_Web_JRB</a> | Tienda en linea |
-| <a href="https://github.com/JosueRBorja/EXAMEN1">EXAMEN1</a> | FRAME: React / FastAPI video platform and local media storage. |
-| <a href="https://github.com/JosueRBorja/html">html</a> | First HTML exercises. |
+| <a href="https://github.com/JosueRBorja/html">html</a> | Project repository. |
 | <a href="https://github.com/JosueRBorja/inspira-proyect">inspira-proyect</a> | Inspira: visual discovery interface, FastAPI and image storage. |
 | <a href="https://github.com/JosueRBorja/Manipulaci-n-3D">Manipulaci-n-3D</a> | Neuro: hand-controlled 3D scenes, neural networks and holographic objects. |
+| <a href="https://github.com/JosueRBorja/microservicios-aws">microservicios-aws</a> | Cuatro APIs con Docker Compose, SQLite, ECS Fargate y Amazon RDS |
 | <a href="https://github.com/JosueRBorja/Portafolio-HTML-JRB">Portafolio-HTML-JRB</a> | Personal web portfolio built with HTML and CSS as part of my Information Systems Engineering studies at UIDE. |
-| <a href="https://github.com/JosueRBorja/Programacion-gestor-de-e-commerce">Programacion-gestor-de-e-commerce</a> | Go e-commerce management project. |
+| <a href="https://github.com/JosueRBorja/Programacion-gestor-de-e-commerce">Programacion-gestor-de-e-commerce</a> | Project repository. |
 | <a href="https://github.com/JosueRBorja/Prototipo-de-youtube">Prototipo-de-youtube</a> | Este es un prototipo de youtube con varios html y css |
-| <a href="https://github.com/JosueRBorja/proyecto-inspira">proyecto-inspira</a> | Proyecto-Integrador |
-| <a href="https://github.com/JosueRBorja/Sistema-Empresarial">Sistema-Empresarial</a> | Preserved EcoRAEE personal version; local storefront and business workflows. |
-| <a href="https://github.com/JosueRBorja/videotube-lite-">videotube-lite- · learning fork</a> | Learning fork: static HTML/CSS site with GitHub Actions deployment to AWS S3 using OIDC. Original project by LeirBaGMC. |
+| <a href="https://github.com/JosueRBorja/proyecto-inspira">proyecto-inspira</a> | Earlier static mockup of Inspira. |
+| <a href="https://github.com/JosueRBorja/Sistema-Empresarial">Sistema-Empresarial</a> | EcoRAEE Cloud: preserved personal application; local storefront and business workflows. |
+| <a href="https://github.com/JosueRBorja/videotube-lite-">videotube-lite- · learning fork</a> | Learning fork of LeirBaGMC: S3 deployment with GitHub Actions and OIDC. |
 | <a href="https://github.com/JosueRBorja/skills-communicate-using-markdown">skills-communicate-using-markdown</a> | Exercise: Communicate using Markdown |
 | <a href="https://github.com/JosueRBorja/skills-connect-the-dots">skills-connect-the-dots</a> | My clone repository |
 | <a href="https://github.com/JosueRBorja/skills-getting-started-with-github-copilot">skills-getting-started-with-github-copilot</a> | Exercise: Get started using GitHub Copilot |
