@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <b>Full Stack Developer · Backend & Cloud · Linux & Cybersecurity.</b><br/>
+  <b>Arquitecto de soluciones en AWS · Desarrollador full stack · Linux y ciberseguridad</b><br/>
   Aprendo construyendo: una idea, una API y un proyecto a la vez.
 </p>
 
@@ -26,7 +26,7 @@
 
 ## About me
 
-I'm **Josue Ramírez Borja**, a **full stack developer with a focus on backend development and cloud**, based in **Quito, Ecuador**. I build applications with **Python, FastAPI and React**, and work on cloud projects with **AWS**.
+Soy **Josue Ramírez Borja**, arquitecto de soluciones en **AWS** y desarrollador full stack en **Quito, Ecuador**. Construyo aplicaciones con **Python, FastAPI y React**. Mis proyectos de arquitectura incluyen [un acortador con EC2, S3 y DynamoDB](https://github.com/JosueRBorja/acortador-enlaces-aws) y [microservicios con ECS Fargate y Amazon RDS](https://github.com/JosueRBorja/microservicios-aws).
 
 My projects connect interfaces, REST APIs and databases, with attention to code organization, validation and testing. I also work with **Linux server administration, backups, Docker and cybersecurity**, using **AlmaLinux, Debian, Ubuntu and Wireshark**.
 
@@ -57,6 +57,12 @@ I combine application development with hands-on **Linux administration and cyber
 
 Start with my full-stack applications and backend/cloud projects. Each repository documents its scope, setup and current limitations.
 
+<a href="https://github.com/JosueRBorja/Sistema-Empresarial"><img src="./assets/studio-ecoraee.svg" width="100%" alt="Sistema Empresarial · EcoRAEE Cloud: tienda, inventario, crédito y trazabilidad RAEE" /></a>
+
+**[Sistema Empresarial · EcoRAEE Cloud](https://github.com/JosueRBorja/Sistema-Empresarial)** es mi proyecto personal de comercio y economía circular. Conecta la tienda de clientes con ventas, taller, inventario y finanzas. Un equipo recibido en canje puede pasar a diagnóstico y quedar vinculado a las piezas que se recuperan o reciclan.
+
+Construido con **React, Vite, FastAPI y SQLite**. La demostración corre en local con datos ficticios y pagos simulados. [Guía y captura](https://github.com/JosueRBorja/Sistema-Empresarial#vista-de-la-aplicación) · [Versión v0.1.0-personal](https://github.com/JosueRBorja/Sistema-Empresarial/tree/v0.1.0-personal)
+
 <a href="https://github.com/JosueRBorja/Manipulaci-n-3D"><img src="./assets/studio-neuro.svg" width="100%" alt="Neuro — manipulate 3D objects with hand gestures, explore neural networks and a connected world" /></a>
 
 **[Explore Neuro →](https://github.com/JosueRBorja/Manipulaci-n-3D)** · Hand tracking, editable holographic scenes and connected worlds.
@@ -76,20 +82,6 @@ A camera-based **Three.js + MediaPipe** experiment: move, rotate and scale objec
 
 A technology storefront with inventory, demo financing, electronic-waste evidence and a circular-network simulation. Built with **React, FastAPI and SQLite**; runs **locally with fictitious data and simulated payments**.
 
-<details>
-<summary><b>Earlier personal version · EcoRAEE Cloud</b></summary>
-
-<a href="https://github.com/JosueRBorja/Sistema-Empresarial"><img src="./assets/studio-ecoraee.svg" width="100%" alt="Featured personal project: EcoRAEE Cloud. React, FastAPI and SQLite. Storefront, trade-ins, inventory, finance and RAEE traceability. Runs locally with simulated payments." /></a>
-
-**[Explore EcoRAEE Cloud →](https://github.com/JosueRBorja/Sistema-Empresarial)** &nbsp;·&nbsp; [Preserved version: v0.1.0-personal](https://github.com/JosueRBorja/Sistema-Empresarial/tree/v0.1.0-personal)
-
-A personal application that connects a customer storefront with sales, technical assessment, inventory and finance. It includes a shopping cart, equipment trade-ins, staff permissions, installment tracking and electronic-waste traceability. Built with **React + Vite, FastAPI and SQLite**, with components organized using **Atomic Design**.
-
-The current prototype runs entirely **locally**, with demo data and simulated payments.
-
-[View the storefront screenshot and setup guide →](https://github.com/JosueRBorja/Sistema-Empresarial#vista-de-la-aplicación)
-
-</details>
 
 <table>
 <tr>
