@@ -121,7 +121,7 @@ A technology storefront with inventory, demo financing, electronic-waste evidenc
 
 <!-- PROJECTS:START -->
 
-**28 public project repositories**, including learning labs and forks.
+**29 public project repositories**, including learning labs and forks.
 
 | Repository | Focus |
 | :--- | :--- |
@@ -145,6 +145,7 @@ A technology storefront with inventory, demo financing, electronic-waste evidenc
 | <a href="https://github.com/JosueRBorja/Programacion-gestor-de-e-commerce">Programacion-gestor-de-e-commerce</a> | Project repository. |
 | <a href="https://github.com/JosueRBorja/Prototipo-de-youtube">Prototipo-de-youtube</a> | Este es un prototipo de youtube con varios html y css |
 | <a href="https://github.com/JosueRBorja/proyecto-inspira">proyecto-inspira</a> | Earlier static mockup of Inspira. |
+| <a href="https://github.com/JosueRBorja/Sistema-Empresarial">Sistema-Empresarial</a> | EcoRAEE Cloud: preserved personal application; local storefront and business workflows. |
 | <a href="https://github.com/JosueRBorja/videotube-lite-">videotube-lite- · learning fork</a> | Learning fork of LeirBaGMC: S3 deployment with GitHub Actions and OIDC. |
 | <a href="https://github.com/JosueRBorja/skills-communicate-using-markdown">skills-communicate-using-markdown</a> | Exercise: Communicate using Markdown |
 | <a href="https://github.com/JosueRBorja/skills-connect-the-dots">skills-connect-the-dots</a> | My clone repository |
