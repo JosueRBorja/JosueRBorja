@@ -121,7 +121,7 @@ A technology storefront with inventory, demo financing, electronic-waste evidenc
 
 <!-- PROJECTS:START -->
 
-**29 public project repositories**, including learning labs and forks.
+**30 public project repositories**, including learning labs and forks.
 
 | Repository | Focus |
 | :--- | :--- |
@@ -140,6 +140,7 @@ A technology storefront with inventory, demo financing, electronic-waste evidenc
 | <a href="https://github.com/JosueRBorja/html">html</a> | Project repository. |
 | <a href="https://github.com/JosueRBorja/inspira-proyect">inspira-proyect</a> | Inspira: visual discovery interface, FastAPI and image storage. |
 | <a href="https://github.com/JosueRBorja/Manipulaci-n-3D">Manipulaci-n-3D</a> | Neuro: hand-controlled 3D scenes, neural networks and holographic objects. |
+| <a href="https://github.com/JosueRBorja/Metro">Metro</a> | codigo de validacion  |
 | <a href="https://github.com/JosueRBorja/microservicios-aws">microservicios-aws</a> | Cuatro APIs con Docker Compose, SQLite, ECS Fargate y Amazon RDS |
 | <a href="https://github.com/JosueRBorja/Portafolio-HTML-JRB">Portafolio-HTML-JRB</a> | Personal web portfolio built with HTML and CSS as part of my Information Systems Engineering studies at UIDE. |
 | <a href="https://github.com/JosueRBorja/Programacion-gestor-de-e-commerce">Programacion-gestor-de-e-commerce</a> | Project repository. |
