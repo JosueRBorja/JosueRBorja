@@ -57,9 +57,9 @@ I combine application development with hands-on **Linux administration and cyber
 
 Start with my full-stack applications and backend/cloud projects. Each repository documents its scope, setup and current limitations.
 
-<a href="https://github.com/JosueRBorja/Sistema-Empresarial"><img src="./assets/studio-ecoraee.svg" width="100%" alt="Sistema Empresarial · EcoRAEE Cloud: tienda, inventario, crédito y trazabilidad RAEE" /></a>
+<a href="https://github.com/JosueRBorja/Sistema-Empresarial"><img src="./assets/studio-ecoraee.svg" width="100%" alt="BabyTech &amp; Mobility · Sistema Empresarial: tienda, inventario, crédito y trazabilidad RAEE" /></a>
 
-**[Sistema Empresarial · EcoRAEE Cloud](https://github.com/JosueRBorja/Sistema-Empresarial)** es mi proyecto personal de comercio y economía circular. Conecta la tienda de clientes con ventas, taller, inventario y finanzas. Un equipo recibido en canje puede pasar a diagnóstico y quedar vinculado a las piezas que se recuperan o reciclan.
+**[BabyTech & Mobility · Sistema Empresarial](https://github.com/JosueRBorja/Sistema-Empresarial)** es mi proyecto personal de comercio y economía circular. Conecta la tienda de clientes con ventas, taller, inventario y finanzas. Un equipo recibido en canje puede pasar a diagnóstico y quedar vinculado a las piezas que se recuperan o reciclan.
 
 Construido con **React, Vite, FastAPI y SQLite**. La demostración corre en local con datos ficticios y pagos simulados. [Guía y captura](https://github.com/JosueRBorja/Sistema-Empresarial#vista-de-la-aplicación) · [Versión v0.1.0-personal](https://github.com/JosueRBorja/Sistema-Empresarial/tree/v0.1.0-personal)
 
@@ -146,7 +146,7 @@ A technology storefront with inventory, demo financing, electronic-waste evidenc
 | <a href="https://github.com/JosueRBorja/Programacion-gestor-de-e-commerce">Programacion-gestor-de-e-commerce</a> | Project repository. |
 | <a href="https://github.com/JosueRBorja/Prototipo-de-youtube">Prototipo-de-youtube</a> | Este es un prototipo de youtube con varios html y css |
 | <a href="https://github.com/JosueRBorja/proyecto-inspira">proyecto-inspira</a> | Earlier static mockup of Inspira. |
-| <a href="https://github.com/JosueRBorja/Sistema-Empresarial">Sistema-Empresarial</a> | EcoRAEE Cloud: preserved personal application; local storefront and business workflows. |
+| <a href="https://github.com/JosueRBorja/Sistema-Empresarial">Sistema-Empresarial</a> | BabyTech &amp; Mobility. Local storefront, inventory, financing and electronic-waste traceability. |
 | <a href="https://github.com/JosueRBorja/videotube-lite-">videotube-lite- · learning fork</a> | Learning fork of LeirBaGMC: S3 deployment with GitHub Actions and OIDC. |
 | <a href="https://github.com/JosueRBorja/skills-communicate-using-markdown">skills-communicate-using-markdown</a> | Exercise: Communicate using Markdown |
 | <a href="https://github.com/JosueRBorja/skills-connect-the-dots">skills-connect-the-dots</a> | My clone repository |
@@ -179,7 +179,7 @@ The icons show tools I've used or explored; they are not proficiency ratings.
 
 | Focus | Evidence in my repositories |
 | :--- | :--- |
-| Full-stack applications | [FRAME](https://github.com/JosueRBorja/EXAMEN1): video publishing, playback and comments. [EcoRAEE](https://github.com/JosueRBorja/Sistema-Empresarial): React, FastAPI, SQLite, roles and business workflows. [Inspira](https://github.com/JosueRBorja/inspira-proyect): web interface, API and image storage. |
+| Full-stack applications | [FRAME](https://github.com/JosueRBorja/EXAMEN1): video publishing, playback and comments. [BabyTech & Mobility](https://github.com/JosueRBorja/Sistema-Empresarial): React, FastAPI, SQLite, roles and business workflows. [Inspira](https://github.com/JosueRBorja/inspira-proyect): web interface, API and image storage. |
 | Backend & data | [Library API](https://github.com/JosueRBorja/api-biblioteca): CRUD with SQLModel. [AWStore](https://github.com/JosueRBorja/EcoRAEE-Cloud): FastAPI, SQLite and circular-commerce workflows. |
 | Interactive 3D | [Neuro](https://github.com/JosueRBorja/Manipulaci-n-3D): Three.js, MediaPipe, hand gestures and scene persistence. |
 | Cloud & delivery | [Nexo](https://github.com/JosueRBorja/acortador-enlaces-aws): EC2, S3, DynamoDB and tests. [VideoTube Lite](https://github.com/JosueRBorja/videotube-lite-): learning fork with an S3/GitHub Actions workflow. |
@@ -276,7 +276,7 @@ Soy **Josue Ramírez Borja**, **desarrollador full stack con enfoque en backend 
 
 Complemento mis proyectos con mis estudios de **Ingeniería en Sistemas de la Información en la UIDE**, y trabajo con **servidores AlmaLinux, Debian y Ubuntu**, **copias de seguridad**, **Docker** y **análisis de tráfico de red con Wireshark**, junto con mi práctica en ciberseguridad.
 
-EcoRAEE Cloud es uno de mis proyectos personales: reúne una tienda, ventas, taller, inventario, finanzas y trazabilidad de equipos electrónicos. Su versión actual funciona de manera local.
+BabyTech & Mobility es uno de mis proyectos personales: reúne una tienda, ventas, taller, inventario, finanzas y trazabilidad de equipos electrónicos. Su versión actual funciona de manera local.
 
 Fuera del código disfruto la fotografía, la naturaleza y los caballos. Este espacio reúne lo que voy aprendiendo y construyendo.
 

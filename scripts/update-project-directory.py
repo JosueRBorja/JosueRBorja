@@ -10,7 +10,7 @@ END = "<!-- PROJECTS:END -->"
 FOCUS = {
     "Manipulaci-n-3D": "Neuro: hand-controlled 3D scenes, neural networks and holographic objects.",
     "EcoRAEE-Cloud": "AWStore: academic circular-commerce application; React, FastAPI and SQLite; local demo.",
-    "Sistema-Empresarial": "EcoRAEE Cloud: preserved personal application; local storefront and business workflows.",
+    "Sistema-Empresarial": "BabyTech & Mobility: local storefront, inventory, financing and electronic-waste traceability.",
     "acortador-enlaces-aws": "Nexo: FastAPI URL shortener with DynamoDB, EC2, S3, CloudFormation and tests.",
     "EXAMEN1": "FRAME: React / FastAPI video platform with SQLite and local media.",
     "inspira-proyect": "Inspira: visual discovery interface, FastAPI and image storage.",
