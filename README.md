@@ -121,7 +121,7 @@ A technology storefront with inventory, demo financing, electronic-waste evidenc
 
 <!-- PROJECTS:START -->
 
-**29 public project repositories**, including learning labs and forks.
+**28 public project repositories**, including learning labs and forks.
 
 | Repository | Focus |
 | :--- | :--- |
@@ -133,7 +133,6 @@ A technology storefront with inventory, demo financing, electronic-waste evidenc
 | <a href="https://github.com/JosueRBorja/Cifrado">Cifrado</a> | XOR text-transformation exercise. |
 | <a href="https://github.com/JosueRBorja/Decifrado_de_contrase-as">Decifrado_de_contrase-as</a> | Reserved repository; no source files currently published. |
 | <a href="https://github.com/JosueRBorja/Decifrado_de_contrase-as.">Decifrado_de_contrase-as.</a> | Local combinatorial-search exercise. |
-| <a href="https://github.com/JosueRBorja/EcoRAEE-Cloud">EcoRAEE-Cloud</a> | AWStore: academic circular-commerce application; React, FastAPI and SQLite; local demo. |
 | <a href="https://github.com/JosueRBorja/Encriptador-Desencriptado-xor">Encriptador-Desencriptado-xor</a> | Python XOR encoding and decoding exercise. |
 | <a href="https://github.com/JosueRBorja/EXAMEN1">EXAMEN1</a> | FRAME: React / FastAPI video platform with SQLite and local media. |
 | <a href="https://github.com/JosueRBorja/Examen_Web_JRB">Examen_Web_JRB</a> | Tienda en linea |
