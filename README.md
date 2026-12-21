@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <b>Arquitecto de soluciones en AWS · Desarrollador full stack · Linux y ciberseguridad</b><br/>
+  <b>Desarrollo full stack · Arquitectura AWS · IA local · Linux y ciberseguridad</b><br/>
   Aprendo construyendo: una idea, una API y un proyecto a la vez.
 </p>
 
@@ -26,13 +26,11 @@
 
 ## About me
 
-Soy **Josue Ramírez Borja**, arquitecto de soluciones en **AWS** y desarrollador full stack en **Quito, Ecuador**. Construyo aplicaciones con **Python, FastAPI y React**. Mis proyectos de arquitectura incluyen [un acortador con EC2, S3 y DynamoDB](https://github.com/JosueRBorja/acortador-enlaces-aws) y [microservicios con ECS Fargate y Amazon RDS](https://github.com/JosueRBorja/microservicios-aws).
+Soy **Josue Ramírez Borja**. Estudio Ingeniería en Sistemas de Información en la **UIDE** y desarrollo aplicaciones desde Quito, Ecuador. Me interesa cómo una decisión de backend cambia lo que ve una persona en pantalla. En [Henry](https://github.com/JosueRBorja/posgrados-uide-henry), por ejemplo, la misma pregunta devuelve información distinta según quién inicia sesión.
 
-My projects connect interfaces, REST APIs and databases, with attention to code organization, validation and testing. I also work with **Linux server administration, backups, Docker and cybersecurity**, using **AlmaLinux, Debian, Ubuntu and Wireshark**.
+Trabajo con **Python, FastAPI, React y Node.js**. En AWS he desarrollado [un acortador con DynamoDB](https://github.com/JosueRBorja/acortador-enlaces-aws) y [cuatro microservicios con ECS Fargate](https://github.com/JosueRBorja/microservicios-aws). También administro servidores Linux y practico con Docker, respaldos y análisis de redes.
 
-Alongside my projects, I'm studying **Information Systems Engineering at Universidad Internacional del Ecuador (UIDE)**.
-
-Outside the terminal, you'll find me with a camera, exploring nature or spending time around horses.
+Fuera del código disfruto la fotografía de naturaleza y los caballos. Al final del perfil encontrarás una selección de mis fotos.
 
 <p align="center">
   <img src="./assets/workspace-terminal.svg" width="100%" alt="Animated terminal: backend, AWS, Linux, security and photography" />
@@ -55,19 +53,21 @@ I combine application development with hands-on **Linux administration and cyber
 
 ## Selected projects
 
-Start with my full-stack applications and backend/cloud projects. Each repository documents its scope, setup and current limitations.
+### [Henry · Campus de Posgrados UIDE](https://github.com/JosueRBorja/posgrados-uide-henry)
 
-<a href="https://github.com/JosueRBorja/Sistema-Empresarial"><img src="./assets/studio-ecoraee.svg" width="100%" alt="BabyTech &amp; Mobility · Sistema Empresarial: tienda, inventario, crédito y trazabilidad RAEE" /></a>
+<a href="https://github.com/JosueRBorja/posgrados-uide-henry"><img src="https://raw.githubusercontent.com/JosueRBorja/posgrados-uide-henry/main/evidencias/henry-campus.png" width="100%" alt="Henry responde una consulta desde el tablero docente del campus UIDE"></a>
 
-**[BabyTech & Mobility · Sistema Empresarial](https://github.com/JosueRBorja/Sistema-Empresarial)** es mi proyecto personal de comercio y economía circular. Conecta la tienda de clientes con ventas, taller, inventario y finanzas. Un equipo recibido en canje puede pasar a diagnóstico y quedar vinculado a las piezas que se recuperan o reciclan.
+Un estudiante entrega un proyecto, el docente revisa la evidencia y coordinación identifica quién necesita apoyo. **Henry** combina consultas por rol con **Ollama** para explicar el proceso y sugerir mensajes que el usuario puede editar.
 
-Construido con **React, Vite, FastAPI y SQLite**. La demostración corre en local con datos ficticios y pagos simulados. [Guía y captura](https://github.com/JosueRBorja/Sistema-Empresarial#vista-de-la-aplicación) · [Versión v0.1.0-personal](https://github.com/JosueRBorja/Sistema-Empresarial/tree/v0.1.0-personal)
+[Ver la galería](https://github.com/JosueRBorja/posgrados-uide-henry#galería) · [Motor de Henry](https://github.com/JosueRBorja/posgrados-uide-henry/blob/main/henry.mjs) · [Pruebas de alertas](https://github.com/JosueRBorja/posgrados-uide-henry/blob/main/communications.test.mjs)
+
+### [Neuro · Interacción 3D](https://github.com/JosueRBorja/Manipulaci-n-3D)
 
 <a href="https://github.com/JosueRBorja/Manipulaci-n-3D"><img src="./assets/studio-neuro.svg" width="100%" alt="Neuro — manipulate 3D objects with hand gestures, explore neural networks and a connected world" /></a>
 
-**[Explore Neuro →](https://github.com/JosueRBorja/Manipulaci-n-3D)** · Hand tracking, editable holographic scenes and connected worlds.
+**Three.js · MediaPipe · JavaScript**
 
-A camera-based **Three.js + MediaPipe** experiment: move, rotate and scale objects with your hands; select controls with gestures; explore neurons and a globe. Includes undo/redo, scene import/export and local dependencies.
+La cámara reconoce gestos para mover y girar objetos en escenas tridimensionales. El proyecto separa la detección de manos, la interpretación de gestos y el renderizado.
 
 <details>
 <summary><b>See Neuro in action · project screenshot</b></summary>
@@ -76,12 +76,15 @@ A camera-based **Three.js + MediaPipe** experiment: move, rotate and scale objec
 
 </details>
 
-<a href="https://github.com/JosueRBorja/EcoRAEE-Cloud"><img src="./assets/studio-awstore.svg" width="100%" alt="AWStore — React, FastAPI and SQLite circular-commerce academic application" /></a>
+### [Arquitectura en AWS](https://github.com/JosueRBorja/microservicios-aws)
 
-**[Explore AWStore →](https://github.com/JosueRBorja/EcoRAEE-Cloud)** · The current academic EcoRAEE application.
+| Caso | Decisión de arquitectura |
+| --- | --- |
+| [Nexo](https://github.com/JosueRBorja/acortador-enlaces-aws) | Separar el sitio en S3, la API en EC2 y los enlaces en DynamoDB. |
+| [Microservicios](https://github.com/JosueRBorja/microservicios-aws) | Comparar cuatro servicios en Docker Compose con su despliegue en ECS Fargate y RDS. |
+| [VideoTube Lite](https://github.com/JosueRBorja/videotube-lite-) | Publicar un sitio estático en S3 mediante GitHub Actions y OIDC. Práctica basada en el proyecto de LeirBaGMC. |
 
-A technology storefront with inventory, demo financing, electronic-waste evidence and a circular-network simulation. Built with **React, FastAPI and SQLite**; runs **locally with fictitious data and simulated payments**.
-
+### Más proyectos
 
 <table>
 <tr>
@@ -121,37 +124,38 @@ A technology storefront with inventory, demo financing, electronic-waste evidenc
 
 <!-- PROJECTS:START -->
 
-**27 public project repositories**, including learning labs and forks.
+**28 repositorios públicos** · Aplicaciones, prácticas y ejercicios guiados.
 
-| Repository | Focus |
+| Proyecto | Descripción |
 | :--- | :--- |
-| <a href="https://github.com/JosueRBorja/acortador-enlaces-aws">acortador-enlaces-aws</a> | Nexo: FastAPI URL shortener with DynamoDB, EC2, S3, CloudFormation and tests. |
-| <a href="https://github.com/JosueRBorja/Add-round-key">Add-round-key</a> | XOR operation on state and round-key matrices. |
-| <a href="https://github.com/JosueRBorja/AES">AES</a> | Academic AES transformations; original team credits: JR, ZR, MV and WJ. |
-| <a href="https://github.com/JosueRBorja/api-biblioteca">api-biblioteca</a> | REST API for managing books and users, built with Python, FastAPI, SQLModel and SQLite. Includes CRUD endpoints and HTTP error handling. |
-| <a href="https://github.com/JosueRBorja/Bruteforce_SIR_Josue">Bruteforce_SIR_Josue</a> | Local enumeration and algorithm-complexity exercise. |
-| <a href="https://github.com/JosueRBorja/Cifrado">Cifrado</a> | XOR text-transformation exercise. |
-| <a href="https://github.com/JosueRBorja/Decifrado_de_contrase-as">Decifrado_de_contrase-as</a> | Reserved repository; no source files currently published. |
-| <a href="https://github.com/JosueRBorja/Decifrado_de_contrase-as.">Decifrado_de_contrase-as.</a> | Local combinatorial-search exercise. |
-| <a href="https://github.com/JosueRBorja/Encriptador-Desencriptado-xor">Encriptador-Desencriptado-xor</a> | Python XOR encoding and decoding exercise. |
-| <a href="https://github.com/JosueRBorja/EXAMEN1">EXAMEN1</a> | FRAME: React / FastAPI video platform with SQLite and local media. |
-| <a href="https://github.com/JosueRBorja/Examen_Web_JRB">Examen_Web_JRB</a> | Tienda en linea |
-| <a href="https://github.com/JosueRBorja/html">html</a> | Project repository. |
-| <a href="https://github.com/JosueRBorja/inspira-proyect">inspira-proyect</a> | Inspira: visual discovery interface, FastAPI and image storage. |
-| <a href="https://github.com/JosueRBorja/Manipulaci-n-3D">Manipulaci-n-3D</a> | Neuro: hand-controlled 3D scenes, neural networks and holographic objects. |
-| <a href="https://github.com/JosueRBorja/microservicios-aws">microservicios-aws</a> | Cuatro APIs con Docker Compose, SQLite, ECS Fargate y Amazon RDS |
-| <a href="https://github.com/JosueRBorja/Portafolio-HTML-JRB">Portafolio-HTML-JRB</a> | Personal web portfolio built with HTML and CSS as part of my Information Systems Engineering studies at UIDE. |
-| <a href="https://github.com/JosueRBorja/Programacion-gestor-de-e-commerce">Programacion-gestor-de-e-commerce</a> | Project repository. |
-| <a href="https://github.com/JosueRBorja/Prototipo-de-youtube">Prototipo-de-youtube</a> | Este es un prototipo de youtube con varios html y css |
-| <a href="https://github.com/JosueRBorja/proyecto-inspira">proyecto-inspira</a> | Earlier static mockup of Inspira. |
-| <a href="https://github.com/JosueRBorja/videotube-lite-">videotube-lite- · learning fork</a> | Learning fork of LeirBaGMC: S3 deployment with GitHub Actions and OIDC. |
-| <a href="https://github.com/JosueRBorja/skills-communicate-using-markdown">skills-communicate-using-markdown</a> | Exercise: Communicate using Markdown |
-| <a href="https://github.com/JosueRBorja/skills-connect-the-dots">skills-connect-the-dots</a> | My clone repository |
-| <a href="https://github.com/JosueRBorja/skills-getting-started-with-github-copilot">skills-getting-started-with-github-copilot</a> | Exercise: Get started using GitHub Copilot |
-| <a href="https://github.com/JosueRBorja/skills-introduction-to-codeql">skills-introduction-to-codeql</a> | Exercise: Introduction to CodeQL |
-| <a href="https://github.com/JosueRBorja/skills-introduction-to-git">skills-introduction-to-git</a> | Exercise: Introduction to Git |
-| <a href="https://github.com/JosueRBorja/skills-review-pull-requests">skills-review-pull-requests</a> | Exercise: Review pull requests |
-| <a href="https://github.com/JosueRBorja/skills-secure-repository-supply-chain">skills-secure-repository-supply-chain</a> | Exercise: Secure your Repository Supply Chain |
+| [Nexo · Enlaces cortos](https://github.com/JosueRBorja/acortador-enlaces-aws) | Acortador de enlaces con FastAPI en EC2, interfaz en S3 y persistencia en DynamoDB. Incluye pruebas y despliegue con CloudFormation. |
+| [AddRoundKey](https://github.com/JosueRBorja/Add-round-key) | Ejercicio universitario de representación de matrices y operaciones XOR en Python. |
+| [Transformaciones AES](https://github.com/JosueRBorja/AES) | Práctica de matrices en Python realizada en equipo en la UIDE por JR, ZR, MV y WJ. |
+| [Biblioteca · SQLite](https://github.com/JosueRBorja/api-biblioteca) | API REST para gestionar libros y usuarios con FastAPI, SQLModel y SQLite. Incluye operaciones CRUD y manejo de errores HTTP. |
+| [Iteradores en Python](https://github.com/JosueRBorja/Bruteforce_SIR_Josue) | Ejercicio académico sobre iteración y coste computacional con datos sintéticos. |
+| [XOR · Fundamentos](https://github.com/JosueRBorja/Cifrado) | Ejercicio introductorio de Python sobre operaciones bit a bit y transformaciones reversibles de texto. |
+| [Seguridad de contraseñas](https://github.com/JosueRBorja/Decifrado_de_contrase-as) | Espacio de documentación académica sobre el uso responsable de credenciales de demostración. |
+| [Contraseñas · Práctica académica](https://github.com/JosueRBorja/Decifrado_de_contrase-as.) | Ejercicio universitario de Python sobre seguridad de contraseñas con ejemplos ficticios. |
+| [XOR · Texto reversible](https://github.com/JosueRBorja/Encriptador-Desencriptado-xor) | Práctica de Python para comprender la representación de texto y la reversibilidad de XOR. |
+| [FRAME · Vídeo](https://github.com/JosueRBorja/EXAMEN1) | Plataforma para publicar y reproducir vídeos con React, Vite y FastAPI. Incluye configuración para desarrollo y EC2. |
+| [Fake Store](https://github.com/JosueRBorja/Examen_Web_JRB) | Prototipo de tienda en línea con catálogo HTML y una API de productos desarrollada en FastAPI y SQLModel. |
+| [Primera página web](https://github.com/JosueRBorja/html) | Práctica inicial de estructura de páginas y contenido en HTML. |
+| [Inspira · Descubrimiento visual](https://github.com/JosueRBorja/inspira-proyect) | Aplicación de exploración visual con una interfaz web y una API separada. |
+| [Neuro · Gestos en 3D](https://github.com/JosueRBorja/Manipulaci-n-3D) | Laboratorio interactivo con Three.js y MediaPipe para explorar escenas tridimensionales mediante gestos de las manos. |
+| [Microservicios en AWS](https://github.com/JosueRBorja/microservicios-aws) | Cuatro servicios de autenticación, usuarios, productos y pedidos con Docker Compose, ECS Fargate y Amazon RDS. |
+| [Portafolio personal](https://github.com/JosueRBorja/Portafolio-HTML-JRB) | Portafolio en HTML y CSS que reúne presentación personal, fotografía y viajes como ejercicio de diseño web. |
+| [Posgrados UIDE · Henry](https://github.com/JosueRBorja/posgrados-uide-henry) | Campus de posgrados con asistente local en Ollama, matrícula, revisión de evidencias, alertas y seguimiento por rol. |
+| [Gestor de comercio · Go](https://github.com/JosueRBorja/Programacion-gestor-de-e-commerce) | Ejercicio de modelado de productos, clientes y pedidos en Go. |
+| [Interfaz de vídeo](https://github.com/JosueRBorja/Prototipo-de-youtube) | Maqueta de navegación entre un catálogo de seis vídeos y sus páginas de detalle con HTML y CSS. |
+| [Inspira · Maqueta](https://github.com/JosueRBorja/proyecto-inspira) | Primera versión de Inspira con páginas de inicio, detalle, registro y acceso en HTML y CSS. |
+| [Markdown](https://github.com/JosueRBorja/skills-communicate-using-markdown) | Ejercicio de GitHub Skills sobre estructura de documentos, imágenes, fragmentos de código y listas de tareas. |
+| [Historial de proyectos](https://github.com/JosueRBorja/skills-connect-the-dots) | Ejercicio de GitHub Skills para relacionar incidencias, cambios y conversaciones de un proyecto. |
+| [GitHub Copilot](https://github.com/JosueRBorja/skills-getting-started-with-github-copilot) | Ejercicio de GitHub Skills sobre asistencia al desarrollo y revisión de propuestas de código. |
+| [Introducción a CodeQL](https://github.com/JosueRBorja/skills-introduction-to-codeql) | Ejercicio de GitHub Skills para interpretar resultados de análisis estático y documentar correcciones. |
+| [Introducción a Git](https://github.com/JosueRBorja/skills-introduction-to-git) | Práctica de GitHub Skills sobre ramas, commits y revisión de cambios. |
+| [Revisión de cambios](https://github.com/JosueRBorja/skills-review-pull-requests) | Ejercicio de GitHub Skills para revisar pull requests y comunicar observaciones sobre cambios de código. |
+| [Seguridad de dependencias](https://github.com/JosueRBorja/skills-secure-repository-supply-chain) | Ejercicio de GitHub Skills sobre inventario de dependencias, alertas y actualizaciones con Dependabot. |
+| [VideoTube Lite](https://github.com/JosueRBorja/videotube-lite-) | Práctica de despliegue de un sitio estático en Amazon S3 con GitHub Actions y OIDC. Proyecto original de LeirBaGMC. |
 
 <!-- PROJECTS:END -->
 
@@ -176,8 +180,8 @@ The icons show tools I've used or explored; they are not proficiency ratings.
 
 | Focus | Evidence in my repositories |
 | :--- | :--- |
-| Full-stack applications | [FRAME](https://github.com/JosueRBorja/EXAMEN1): video publishing, playback and comments. [BabyTech & Mobility](https://github.com/JosueRBorja/Sistema-Empresarial): React, FastAPI, SQLite, roles and business workflows. [Inspira](https://github.com/JosueRBorja/inspira-proyect): web interface, API and image storage. |
-| Backend & data | [Library API](https://github.com/JosueRBorja/api-biblioteca): CRUD with SQLModel. [AWStore](https://github.com/JosueRBorja/EcoRAEE-Cloud): FastAPI, SQLite and circular-commerce workflows. |
+| Full-stack applications | [FRAME](https://github.com/JosueRBorja/EXAMEN1) · React, Vite y FastAPI. [Henry](https://github.com/JosueRBorja/posgrados-uide-henry) · Express, SQLite y Ollama. |
+| Backend & data | [Biblioteca](https://github.com/JosueRBorja/api-biblioteca) · FastAPI y SQLModel. [Inspira](https://github.com/JosueRBorja/inspira-proyect) · API y almacenamiento de imágenes. |
 | Interactive 3D | [Neuro](https://github.com/JosueRBorja/Manipulaci-n-3D): Three.js, MediaPipe, hand gestures and scene persistence. |
 | Cloud & delivery | [Nexo](https://github.com/JosueRBorja/acortador-enlaces-aws): EC2, S3, DynamoDB and tests. [VideoTube Lite](https://github.com/JosueRBorja/videotube-lite-): learning fork with an S3/GitHub Actions workflow. |
 | Continuing practice | Go, Java, Linux, system administration and security through coursework and labs. |
@@ -257,7 +261,6 @@ I enjoy spaces where people share what they're building, solve problems together
 
 <sub>Automatically refreshed daily from GitHub data. Language sizes describe repository code, not proficiency.</sub>
 
-
 ## Activity
 
 <picture>
@@ -273,7 +276,7 @@ Soy **Josue Ramírez Borja**, **desarrollador full stack con enfoque en backend 
 
 Complemento mis proyectos con mis estudios de **Ingeniería en Sistemas de la Información en la UIDE**, y trabajo con **servidores AlmaLinux, Debian y Ubuntu**, **copias de seguridad**, **Docker** y **análisis de tráfico de red con Wireshark**, junto con mi práctica en ciberseguridad.
 
-BabyTech & Mobility es uno de mis proyectos personales: reúne una tienda, ventas, taller, inventario, finanzas y trazabilidad de equipos electrónicos. Su versión actual funciona de manera local.
+En el campus de posgrados, Henry ayuda a consultar avances y preparar comunicaciones sin delegar la evaluación académica en el modelo.
 
 Fuera del código disfruto la fotografía, la naturaleza y los caballos. Este espacio reúne lo que voy aprendiendo y construyendo.
 
