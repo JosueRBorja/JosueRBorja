@@ -55,7 +55,7 @@ I combine application development with hands-on **Linux administration and cyber
 
 ### [Henry · Campus de Posgrados UIDE](https://github.com/JosueRBorja/posgrados-uide-henry)
 
-<a href="https://github.com/JosueRBorja/posgrados-uide-henry"><img src="https://raw.githubusercontent.com/JosueRBorja/posgrados-uide-henry/main/evidencias/henry-campus.png" width="100%" alt="Henry responde una consulta desde el tablero docente del campus UIDE"></a>
+<a href="https://github.com/JosueRBorja/posgrados-uide-henry"><img src="./assets/henry-neon.png" width="100%" alt="Henry, caballo de neón azul y violeta al galope"></a>
 
 Un estudiante entrega un proyecto, el docente revisa la evidencia y coordinación identifica quién necesita apoyo. **Henry** combina consultas por rol con **Ollama** para explicar el proceso y sugerir mensajes que el usuario puede editar.
 
