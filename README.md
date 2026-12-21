@@ -124,38 +124,38 @@ La cámara reconoce gestos para mover y girar objetos en escenas tridimensionale
 
 <!-- PROJECTS:START -->
 
-**28 repositorios públicos** · Aplicaciones, prácticas y ejercicios guiados.
+**28 public project repositories**, including learning labs and forks.
 
-| Proyecto | Descripción |
+| Repository | Focus |
 | :--- | :--- |
-| [Nexo · Enlaces cortos](https://github.com/JosueRBorja/acortador-enlaces-aws) | Acortador de enlaces con FastAPI en EC2, interfaz en S3 y persistencia en DynamoDB. Incluye pruebas y despliegue con CloudFormation. |
-| [AddRoundKey](https://github.com/JosueRBorja/Add-round-key) | Ejercicio universitario de representación de matrices y operaciones XOR en Python. |
-| [Transformaciones AES](https://github.com/JosueRBorja/AES) | Práctica de matrices en Python realizada en equipo en la UIDE por JR, ZR, MV y WJ. |
-| [Biblioteca · SQLite](https://github.com/JosueRBorja/api-biblioteca) | API REST para gestionar libros y usuarios con FastAPI, SQLModel y SQLite. Incluye operaciones CRUD y manejo de errores HTTP. |
-| [Iteradores en Python](https://github.com/JosueRBorja/Bruteforce_SIR_Josue) | Ejercicio académico sobre iteración y coste computacional con datos sintéticos. |
-| [XOR · Fundamentos](https://github.com/JosueRBorja/Cifrado) | Ejercicio introductorio de Python sobre operaciones bit a bit y transformaciones reversibles de texto. |
-| [Seguridad de contraseñas](https://github.com/JosueRBorja/Decifrado_de_contrase-as) | Espacio de documentación académica sobre el uso responsable de credenciales de demostración. |
-| [Contraseñas · Práctica académica](https://github.com/JosueRBorja/Decifrado_de_contrase-as.) | Ejercicio universitario de Python sobre seguridad de contraseñas con ejemplos ficticios. |
-| [XOR · Texto reversible](https://github.com/JosueRBorja/Encriptador-Desencriptado-xor) | Práctica de Python para comprender la representación de texto y la reversibilidad de XOR. |
-| [FRAME · Vídeo](https://github.com/JosueRBorja/EXAMEN1) | Plataforma para publicar y reproducir vídeos con React, Vite y FastAPI. Incluye configuración para desarrollo y EC2. |
-| [Fake Store](https://github.com/JosueRBorja/Examen_Web_JRB) | Prototipo de tienda en línea con catálogo HTML y una API de productos desarrollada en FastAPI y SQLModel. |
-| [Primera página web](https://github.com/JosueRBorja/html) | Práctica inicial de estructura de páginas y contenido en HTML. |
-| [Inspira · Descubrimiento visual](https://github.com/JosueRBorja/inspira-proyect) | Aplicación de exploración visual con una interfaz web y una API separada. |
-| [Neuro · Gestos en 3D](https://github.com/JosueRBorja/Manipulaci-n-3D) | Laboratorio interactivo con Three.js y MediaPipe para explorar escenas tridimensionales mediante gestos de las manos. |
-| [Microservicios en AWS](https://github.com/JosueRBorja/microservicios-aws) | Cuatro servicios de autenticación, usuarios, productos y pedidos con Docker Compose, ECS Fargate y Amazon RDS. |
-| [Portafolio personal](https://github.com/JosueRBorja/Portafolio-HTML-JRB) | Portafolio en HTML y CSS que reúne presentación personal, fotografía y viajes como ejercicio de diseño web. |
-| [Posgrados UIDE · Henry](https://github.com/JosueRBorja/posgrados-uide-henry) | Campus de posgrados con asistente local en Ollama, matrícula, revisión de evidencias, alertas y seguimiento por rol. |
-| [Gestor de comercio · Go](https://github.com/JosueRBorja/Programacion-gestor-de-e-commerce) | Ejercicio de modelado de productos, clientes y pedidos en Go. |
-| [Interfaz de vídeo](https://github.com/JosueRBorja/Prototipo-de-youtube) | Maqueta de navegación entre un catálogo de seis vídeos y sus páginas de detalle con HTML y CSS. |
-| [Inspira · Maqueta](https://github.com/JosueRBorja/proyecto-inspira) | Primera versión de Inspira con páginas de inicio, detalle, registro y acceso en HTML y CSS. |
-| [Markdown](https://github.com/JosueRBorja/skills-communicate-using-markdown) | Ejercicio de GitHub Skills sobre estructura de documentos, imágenes, fragmentos de código y listas de tareas. |
-| [Historial de proyectos](https://github.com/JosueRBorja/skills-connect-the-dots) | Ejercicio de GitHub Skills para relacionar incidencias, cambios y conversaciones de un proyecto. |
-| [GitHub Copilot](https://github.com/JosueRBorja/skills-getting-started-with-github-copilot) | Ejercicio de GitHub Skills sobre asistencia al desarrollo y revisión de propuestas de código. |
-| [Introducción a CodeQL](https://github.com/JosueRBorja/skills-introduction-to-codeql) | Ejercicio de GitHub Skills para interpretar resultados de análisis estático y documentar correcciones. |
-| [Introducción a Git](https://github.com/JosueRBorja/skills-introduction-to-git) | Práctica de GitHub Skills sobre ramas, commits y revisión de cambios. |
-| [Revisión de cambios](https://github.com/JosueRBorja/skills-review-pull-requests) | Ejercicio de GitHub Skills para revisar pull requests y comunicar observaciones sobre cambios de código. |
-| [Seguridad de dependencias](https://github.com/JosueRBorja/skills-secure-repository-supply-chain) | Ejercicio de GitHub Skills sobre inventario de dependencias, alertas y actualizaciones con Dependabot. |
-| [VideoTube Lite](https://github.com/JosueRBorja/videotube-lite-) | Práctica de despliegue de un sitio estático en Amazon S3 con GitHub Actions y OIDC. Proyecto original de LeirBaGMC. |
+| <a href="https://github.com/JosueRBorja/acortador-enlaces-aws">acortador-enlaces-aws</a> | Nexo: FastAPI URL shortener with DynamoDB, EC2, S3, CloudFormation and tests. |
+| <a href="https://github.com/JosueRBorja/Add-round-key">Add-round-key</a> | XOR operation on state and round-key matrices. |
+| <a href="https://github.com/JosueRBorja/AES">AES</a> | Academic AES transformations; original team credits: JR, ZR, MV and WJ. |
+| <a href="https://github.com/JosueRBorja/api-biblioteca">api-biblioteca</a> | API REST para gestionar libros y usuarios con FastAPI, SQLModel y SQLite. Incluye operaciones CRUD y manejo de errores HTTP. |
+| <a href="https://github.com/JosueRBorja/Bruteforce_SIR_Josue">Bruteforce_SIR_Josue</a> | Local enumeration and algorithm-complexity exercise. |
+| <a href="https://github.com/JosueRBorja/Cifrado">Cifrado</a> | XOR text-transformation exercise. |
+| <a href="https://github.com/JosueRBorja/Decifrado_de_contrase-as">Decifrado_de_contrase-as</a> | Reserved repository; no source files currently published. |
+| <a href="https://github.com/JosueRBorja/Decifrado_de_contrase-as.">Decifrado_de_contrase-as.</a> | Local combinatorial-search exercise. |
+| <a href="https://github.com/JosueRBorja/Encriptador-Desencriptado-xor">Encriptador-Desencriptado-xor</a> | Python XOR encoding and decoding exercise. |
+| <a href="https://github.com/JosueRBorja/EXAMEN1">EXAMEN1</a> | FRAME: React / FastAPI video platform with SQLite and local media. |
+| <a href="https://github.com/JosueRBorja/Examen_Web_JRB">Examen_Web_JRB</a> | Prototipo de tienda en línea con catálogo HTML y una API de productos desarrollada en FastAPI y SQLModel. |
+| <a href="https://github.com/JosueRBorja/html">html</a> | Práctica inicial de estructura de páginas y contenido en HTML. |
+| <a href="https://github.com/JosueRBorja/inspira-proyect">inspira-proyect</a> | Inspira: visual discovery interface, FastAPI and image storage. |
+| <a href="https://github.com/JosueRBorja/Manipulaci-n-3D">Manipulaci-n-3D</a> | Neuro: hand-controlled 3D scenes, neural networks and holographic objects. |
+| <a href="https://github.com/JosueRBorja/microservicios-aws">microservicios-aws</a> | Cuatro servicios de autenticación, usuarios, productos y pedidos con Docker Compose, ECS Fargate y Amazon RDS. |
+| <a href="https://github.com/JosueRBorja/Portafolio-HTML-JRB">Portafolio-HTML-JRB</a> | Portafolio en HTML y CSS que reúne presentación personal, fotografía y viajes como ejercicio de diseño web. |
+| <a href="https://github.com/JosueRBorja/posgrados-uide-henry">posgrados-uide-henry</a> | Campus de posgrados con asistente local en Ollama, matrícula, revisión de evidencias, alertas y seguimiento por rol. |
+| <a href="https://github.com/JosueRBorja/Programacion-gestor-de-e-commerce">Programacion-gestor-de-e-commerce</a> | Ejercicio de modelado de productos, clientes y pedidos en Go. |
+| <a href="https://github.com/JosueRBorja/Prototipo-de-youtube">Prototipo-de-youtube</a> | Maqueta de navegación entre un catálogo de seis vídeos y sus páginas de detalle con HTML y CSS. |
+| <a href="https://github.com/JosueRBorja/proyecto-inspira">proyecto-inspira</a> | Earlier static mockup of Inspira. |
+| <a href="https://github.com/JosueRBorja/videotube-lite-">videotube-lite- · learning fork</a> | Learning fork of LeirBaGMC: S3 deployment with GitHub Actions and OIDC. |
+| <a href="https://github.com/JosueRBorja/skills-communicate-using-markdown">skills-communicate-using-markdown</a> | Ejercicio de GitHub Skills sobre estructura de documentos, imágenes, fragmentos de código y listas de tareas. |
+| <a href="https://github.com/JosueRBorja/skills-connect-the-dots">skills-connect-the-dots</a> | Ejercicio de GitHub Skills para relacionar incidencias, cambios y conversaciones de un proyecto. |
+| <a href="https://github.com/JosueRBorja/skills-getting-started-with-github-copilot">skills-getting-started-with-github-copilot</a> | Ejercicio de GitHub Skills sobre asistencia al desarrollo y revisión de propuestas de código. |
+| <a href="https://github.com/JosueRBorja/skills-introduction-to-codeql">skills-introduction-to-codeql</a> | Ejercicio de GitHub Skills para interpretar resultados de análisis estático y documentar correcciones. |
+| <a href="https://github.com/JosueRBorja/skills-introduction-to-git">skills-introduction-to-git</a> | Práctica de GitHub Skills sobre ramas, commits y revisión de cambios. |
+| <a href="https://github.com/JosueRBorja/skills-review-pull-requests">skills-review-pull-requests</a> | Ejercicio de GitHub Skills para revisar pull requests y comunicar observaciones sobre cambios de código. |
+| <a href="https://github.com/JosueRBorja/skills-secure-repository-supply-chain">skills-secure-repository-supply-chain</a> | Ejercicio de GitHub Skills sobre inventario de dependencias, alertas y actualizaciones con Dependabot. |
 
 <!-- PROJECTS:END -->
 
